@@ -5,13 +5,8 @@ on:
   workflow_dispatch:
 
 jobs:
-  kontroll:
-    runs-on: ubuntu-latest
-    steps:
-      - run: echo "Actions fungerar"
-
   mac:
-    runs-on: macos-14
+    runs-on: macos-latest
     steps:
       - uses: actions/checkout@v4
 
